@@ -16,7 +16,7 @@ Located in `Assignments/Power BI Main/`. The dashboard explores sales and profit
 ## Repository contents
 - `.pbix` — Power BI report files.
 - `.xlsx` — source workbooks used by selected assignments.
-- `README.md` files in project folders — project-specific descriptions.
+- Project-level `README.md` files — dashboard descriptions.
 - Screenshot folders — dashboard captures.
 
 ## Open the reports
@@ -27,7 +27,7 @@ Located in `Assignments/Power BI Main/`. The dashboard explores sales and profit
 5. Refresh the data model if required.
 
 ## Notes
-Screenshots and report files are provided as portfolio and learning artefacts. Metrics and findings described in individual project READMEs relate to their included datasets and should not be interpreted as current business performance.
+Screenshots and report files are portfolio and learning artefacts. Metrics and findings described in individual project READMEs relate to their included datasets and should not be interpreted as current business performance.
 
 ## License
 No license is currently specified. Respect the terms of the included datasets and Microsoft Power BI.
